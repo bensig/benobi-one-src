@@ -41,18 +41,18 @@ Ben Sigman is a Bitcoin developer, AI entrepreneur and bestselling author. He re
 
 ### Quantum computing and Bitcoin
 
-- **BeInCrypto / Yahoo Finance** (Feb 18, 2026) — Quoted on the Q-Day debate: the "real threat isn't a quantum computer" but the "fear of one." [Read](https://finance.yahoo.com/news/bitcoin-ready-q-day-cryptoquant-131601641.html)
-- **BeInCrypto / Yahoo Tech** (Mar 31, 2026) — Cited on the timeline for quantum attacks on Bitcoin. [Read](https://tech.yahoo.com/science/articles/quantum-computers-could-crack-bitcoin-024448577.html)
-- **AInvest** — "Ben Sigman Integrates Post-Quantum Algorithms into Bitcoin Wallet." [Read](https://www.ainvest.com/news/ben-sigman-integrates-post-quantum-algorithms-bitcoin-wallet-2506/)
+- [“Is Bitcoin Ready for Q-Day? CryptoQuant CEO Says the Real Bottleneck Isn’t Technical”](https://finance.yahoo.com/news/bitcoin-ready-q-day-cryptoquant-131601641.html) — BeInCrypto via Yahoo Finance, Feb 18, 2026
+- [“Quantum Computers Could Crack Bitcoin Far Sooner Than Expected, Caltech Finds”](https://tech.yahoo.com/science/articles/quantum-computers-could-crack-bitcoin-024448577.html) — BeInCrypto via Yahoo Tech, Mar 31, 2026
+- [“Ben Sigman Integrates Post-Quantum Algorithms into Bitcoin Wallet”](https://www.ainvest.com/news/ben-sigman-integrates-post-quantum-algorithms-bitcoin-wallet-2506/) — AInvest
 
 ### AI
 
-- **Forbes** (Apr 9, 2026) — "Milla Jovovich Goes Open Source, Guns Blazing, With Top AI Memory Code." [Read](https://www.forbes.com/sites/joshpearce/2026/04/09/milla-jovovich-goes-open-source-guns-blazing-with--top-ai-memory-code/)
-- **Decrypt / Yahoo Tech** — "Fifth Element Star Milla Jovovich Builds AI Memory Tool." [Read](https://tech.yahoo.com/ai/meta-ai/articles/fifth-element-star-milla-jovovich-192727774.html)
-- **Bitcoin.com News** — "Resident Evil Star Milla Jovovich Builds AI Memory Tool With Engineer Ben Sigman." [Read](https://news.bitcoin.com/resident-evil-star-milla-jovovich-builds-ai-memory-tool-with-engineer-ben-sigman/)
+- [“Milla Jovovich Goes Open Source, Guns Blazing, With Top AI Memory Code”](https://www.forbes.com/sites/joshpearce/2026/04/09/milla-jovovich-goes-open-source-guns-blazing-with--top-ai-memory-code/) — Forbes, Apr 9, 2026
+- [“Resident Evil Star Milla Jovovich Builds AI Memory Tool With Engineer Ben Sigman”](https://news.bitcoin.com/resident-evil-star-milla-jovovich-builds-ai-memory-tool-with-engineer-ben-sigman/) — Bitcoin.com News, Apr 7, 2026
+- [“Fifth Element Star Milla Jovovich Reveals AI Memory Tool MemPalace”](https://tech.yahoo.com/ai/meta-ai/articles/fifth-element-star-milla-jovovich-192727774.html) — Decrypt via Yahoo Tech
 
 ### Bitcoin and books
 
-- **Thought Catalog** (Feb 15, 2026) — Review of *Bitcoin One Million*. [Read](https://thoughtcatalog.com/january-nelson/2026/02/15-things-we-learned-from-the-book-predicting-all-middle-class-jobs-will-be-gone-by-2033/)
-- **Free Press Journal** — On the viral AI-jobs timeline from *Bitcoin One Million*. [Read](https://www.freepressjournal.in/tech/doctors-soldiers-teachers-lawyers-viral-ai-timeline-predicts-all-these-jobs-could-vanish-by-2033-sparks-fear-globally)
-- **Decrypt** — Quoted on the "Apex Predator of Money" shark sculpture at Bitcoin Alpha. [Read](https://decrypt.co/345710/no-bull-bitcoiners-tribute-predator-money-shark-satutue)
+- [“15 Things We Learned From the Book Predicting All Middle Class Jobs Will Be Gone by 2033”](https://thoughtcatalog.com/january-nelson/2026/02/15-things-we-learned-from-the-book-predicting-all-middle-class-jobs-will-be-gone-by-2033/) — Thought Catalog, Feb 27, 2026
+- [“Doctors, Soldiers, Teachers, Lawyers: Viral AI Timeline Predicts All These Jobs Could Vanish By 2033, Sparks Fear Globally”](https://www.freepressjournal.in/tech/doctors-soldiers-teachers-lawyers-viral-ai-timeline-predicts-all-these-jobs-could-vanish-by-2033-sparks-fear-globally) — Free Press Journal, Feb 27, 2026
+- [“No Bull? Bitcoin Recognized as ‘Apex Predator of Money’ With Shark Statue”](https://decrypt.co/345710/no-bull-bitcoiners-tribute-predator-money-shark-satutue) — Decrypt, Oct 23, 2025
