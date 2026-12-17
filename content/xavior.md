@@ -1,15 +1,16 @@
 +++
 title = "XAVIOR"
 slug = "xavior"
+seo_title = "XAVIOR — Grow Your Network with AI"
 thumbnail = "images/xavior-ai-square.jpg"
-description = "XAVIOR finds your ideal customers and starts the conversation. Describe who you want to reach — XAVIOR finds the leads and runs the outreach from your own domain."
+description = "XAVIOR helps you grow your network with AI. Describe the people you want to meet; XAVIOR finds them, drafts a personal first email and sends it from your own domain."
 +++
 
 <div class="mp-page">
 
 <div class="mp-hero">
   <img src="/images/xavior-ai-square.jpg" alt="XAVIOR" class="mp-logo">
-  <p class="mp-tagline">Describe your ideal customer. We'll find them.</p>
+  <p class="mp-tagline">Grow your network with AI.</p>
 </div>
 
 <div class="mp-stats">
@@ -19,7 +20,7 @@ description = "XAVIOR finds your ideal customers and starts the conversation. De
   </div>
   <div class="mp-stat">
     <span class="mp-stat-num">3 steps</span>
-    <span class="mp-stat-label">Domain → leads → campaign</span>
+    <span class="mp-stat-label">Describe → review → reach out</span>
   </div>
   <div class="mp-stat">
     <span class="mp-stat-num">MCP</span>
@@ -35,9 +36,9 @@ description = "XAVIOR finds your ideal customers and starts the conversation. De
 
 ## The Problem
 
-Finding new customers means stitching together a lead list, an enrichment tool, a sending setup, and a sequencer — then babysitting all four.
+The people who could change your business are out there. Reaching them usually means a lead list, an enrichment tool, a sending setup and a sequencer — then hours of manual follow-up.
 
-Most of the time goes into setup, not conversations.
+Most of the time goes into setup, not into meeting people.
 
 </div>
 
@@ -45,9 +46,9 @@ Most of the time goes into setup, not conversations.
 
 ## What XAVIOR Does
 
-Describe your ideal customer in plain English — "dentists in Texas," "CPAs," "software engineers." XAVIOR searches its AI-enriched lead database, enriches each profile, and writes hyper-targeted outreach.
+Describe the people you want to meet in plain English — "dentists in Texas," "CPAs," "software engineers." XAVIOR finds them, enriches each profile, and drafts a personal first email for each person.
 
-New leads land in a review queue first. You approve, XAVIOR sends — paced, from inboxes on your own domain.
+Every new match waits in a review queue. You approve, and XAVIOR sends at a steady pace from inboxes on your own domain. Replies come straight to you — the conversation and the relationship are yours.
 
 **Less setup. More conversations.**
 
@@ -60,15 +61,15 @@ New leads land in a review queue first. You approve, XAVIOR sends — paced, fro
 <div class="mp-architecture">
   <div class="mp-arch-item">
     <span class="mp-arch-icon">◉</span>
-    <strong>01 — Connect your domain</strong> — Add sending inboxes on your own domain
+    <strong>01 — Describe who you want to meet</strong> — Set up your business profile and the groups of people you want to reach
   </div>
   <div class="mp-arch-item">
     <span class="mp-arch-icon">⟁</span>
-    <strong>02 — Find your leads</strong> — Describe who you want; XAVIOR searches and enriches matching profiles
+    <strong>02 — Review the people XAVIOR finds</strong> — Approve the matches you want; skip the rest
   </div>
   <div class="mp-arch-item">
     <span class="mp-arch-icon">◧</span>
-    <strong>03 — Start your campaign</strong> — Paced drip campaigns, with replies coming back to you
+    <strong>03 — Start the conversation</strong> — Personal first emails and follow-ups, sent from your own domain
   </div>
 </div>
 
@@ -81,27 +82,27 @@ New leads land in a review queue first. You approve, XAVIOR sends — paced, fro
 <div class="mp-features">
   <div class="mp-feature">
     <strong>Plain-English search</strong>
-    <span>Describe your ideal customer; get matching leads from an AI-enriched database</span>
+    <span>Describe the people you want to meet; get matches from an AI-enriched database</span>
   </div>
   <div class="mp-feature">
     <strong>Review queue</strong>
-    <span>New leads wait for your approval before anything is sent</span>
+    <span>New matches wait for your approval before anything is sent</span>
+  </div>
+  <div class="mp-feature">
+    <strong>Personal first emails</strong>
+    <span>Each profile is enriched so every email is written for that person</span>
   </div>
   <div class="mp-feature">
     <strong>Your domain, your inboxes</strong>
-    <span>Send from your own domain, not a shared pool</span>
+    <span>Send from your own domain, so replies come straight to you</span>
   </div>
   <div class="mp-feature">
-    <strong>Paced drip campaigns</strong>
+    <strong>Paced sending and follow-ups</strong>
     <span>Run several campaigns at once, each sending at a safe pace</span>
   </div>
   <div class="mp-feature">
     <strong>Compliance built in</strong>
     <span>Suppression lists and unsubscribes handled automatically</span>
-  </div>
-  <div class="mp-feature">
-    <strong>Targeted letters</strong>
-    <span>Each profile is enriched so every email is written for that person</span>
   </div>
 </div>
 
@@ -111,9 +112,9 @@ New leads land in a review queue first. You approve, XAVIOR sends — paced, fro
 
 ## In Your AI Assistant
 
-XAVIOR runs inside Claude, Claude Code, ChatGPT, Codex, and any other MCP client.
+XAVIOR works inside Claude, Claude Code, ChatGPT, Codex, and any other MCP client.
 
-Your assistant can prepare a search, review leads, set up your business profile and customer groups, draft and rewrite letters, report results, and pause a campaign. It never buys credits, and it can't start a search or a send on its own — you press Start in XAVIOR.
+Your assistant can set up your business profile and the groups of people you want to reach, prepare a search, review matches, draft and rewrite emails, report results, and pause a campaign. You stay in control of credits and of what gets sent.
 
 </div>
 
@@ -124,7 +125,7 @@ Patent Pending · App. No. 63/919,350 · Filed 11/17/2025 · © 2026 XAVIOR
 </div>
 
 <div class="mp-cta-row">
-  <a href="https://xavior.ai" class="btn-cta" target="_blank" rel="noopener">Get 100 Free Leads →</a>
+  <a href="https://xavior.ai" class="btn-cta" target="_blank" rel="noopener">Start with 100 Free Leads →</a>
 </div>
 
 </div>

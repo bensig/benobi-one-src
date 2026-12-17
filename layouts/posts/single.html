@@ -1,8 +1,8 @@
-{{ define "og-title" }}
-  {{ .Title }} - {{ .Site.Title }}
+{{ define "og-title" }}{{- /* trim */ -}}
+  {{ .Title }} - {{ .Site.Title }}{{- /* trim */ -}}
 {{ end }}
-{{ define "title" }}
-  {{ .Title }} - {{ .Site.Title }}
+{{ define "title" }}{{- /* trim */ -}}
+  {{ .Title }} - {{ .Site.Title }}{{- /* trim */ -}}
 {{ end }}
 {{ define "content" }}
   {{ partial "post.html" . }}

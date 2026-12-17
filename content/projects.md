@@ -12,9 +12,9 @@ This list contains most of the projects I have worked on since 2013.
 
 ## [XAVIOR (2026)](/xavior/)
 
-{{% portfolio image="/images/xavior-ai-square.jpg" alt="XAVIOR AI Customer Finder" link="/xavior/" class="portfolio-image" %}}
+{{% portfolio image="/images/xavior-ai-square.jpg" alt="XAVIOR — Grow your network with AI" link="/xavior/" class="portfolio-image" %}}
 
-XAVIOR finds your ideal customers and starts the conversation. Describe who you want to reach in plain English — "dentists in Texas," "CPAs," "software engineers" — and XAVIOR searches its AI-enriched lead database, queues matches for your review, and runs paced email campaigns from inboxes on your own domain. It also connects to Claude, ChatGPT, and Codex over MCP, so your AI assistant can prep searches, review leads, and draft outreach. Your first 100 leads are free. Currently raising at $12M.
+XAVIOR helps you grow your network with AI. Describe the people you want to meet in plain English — "dentists in Texas," "CPAs," "software engineers" — and XAVIOR finds them, puts each match in a queue for your review, and drafts a personal first email. Emails go out at a steady pace from inboxes on your own domain, so replies come straight to you. It also works inside Claude, ChatGPT and Codex over MCP. Your first 100 leads are free. Currently raising at $12M.
 
 {{% /portfolio %}}
 
