@@ -45,7 +45,8 @@ pygmentsUseClasses = true
     enableLineShare = false
     enableLinkedInShare = false
 
-    thumbnail = "images/benobi-one.png"
+    thumbnail = "images/benobi-cryptography.jpg"
+    twitter_card = "summary_large_image"
 
     # Custom CSS
     custom_css = ["css/custom.css"]

@@ -15,7 +15,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="{{ .Permalink }}">
     <meta property="og:image" content="{{ if .IsPage }}{{ .Site.BaseURL }}{{ .Params.thumbnail }}{{ else }}{{ .Site.BaseURL }}{{ .Site.Params.thumbnail }}{{ end }}">
-    <meta name="twitter:card" content="summary">
+    <meta name="twitter:card" content="{{ if .IsPage }}{{ .Params.twitter_card | default "summary" }}{{ else }}{{ .Site.Params.twitter_card | default "summary" }}{{ end }}">
     <meta name="twitter:site" content="@bensig">
     <meta name="twitter:image" content="{{ if .IsPage }}{{ .Site.BaseURL }}{{ .Params.thumbnail }}{{ else }}{{ .Site.BaseURL }}{{ .Site.Params.thumbnail }}{{ end }}">
 

@@ -636,3 +636,17 @@ a:before, a:after {
 .home-bio .home-heading {
   margin-top: 2.5rem !important;
 }
+
+/* Typographic hero graphics (homepage, press) */
+.home-hero,
+.press-hero {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.press-hero {
+  max-width: 900px;
+}

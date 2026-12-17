@@ -1,9 +1,12 @@
 +++
 title = "Press"
 slug = "press"
-thumbnail = "images/benobi-headshot.png"
+thumbnail = "images/benobi-press-q-day.jpg"
+twitter_card = "summary_large_image"
 description = "Press kit for Ben Sigman: interview topics on AI, quantum computing and Bitcoin cryptography, press contact, downloadable headshots and past coverage."
 +++
+
+<img class="press-hero" src="/images/benobi-press-q-day.jpg" alt="Q-Day: the day a quantum computer can break the public-key cryptography that secures Bitcoin, banking and the internet.">
 
 ## Press inquiries
 
