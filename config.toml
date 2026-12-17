@@ -27,9 +27,9 @@ pygmentsUseClasses = true
 
 [params]
     author = "Ben Sigman"
-    description = "AI Agent Orchestrator, Systems Engineer, and Bitcoin Advocate"
-    keywords = "ai,agents,orchestrator,bitcoin,engineering,product,leadership,developer,blockchain,llm,fine-tuning"
-    info = "AI Agent Orchestrator, Systems Engineer, and Bitcoin Advocate"
+    description = "Bitcoin developer, AI entrepreneur and bestselling author"
+    keywords = "bitcoin,quantum computing,post-quantum cryptography,elliptic curve cryptography,ai,encryption,bitcoin developer,quantumrekt,bitcoin one million"
+    info = "Bitcoin developer. AI entrepreneur. Bestselling author."
     avatarurl = "images/bensigman.jpg"
 
     hideCredits = true
@@ -83,9 +83,9 @@ pygmentsUseClasses = true
         # You can configure the theme parameter for each language.
         [languages.en.params]
             author = "Ben Sigman"
-            info = "AI agent orchestrator, systems engineer, author, and Bitcoin advocate"
-            description = "Ben Sigman is an AI agent orchestrator and systems engineer who builds AI-powered products, fine-tunes local models, and writes code and books when not evangelizing magic internet money."
-            keywords = "ai,agents,orchestrator,bitcoin,engineering,product,leadership,developer,blockchain,llm,fine-tuning"
+            info = "Bitcoin developer. AI entrepreneur. Bestselling author."
+            description = "Ben Sigman researches how AI, mathematics and quantum computing threaten the cryptography securing Bitcoin, banking and the internet."
+            keywords = "bitcoin,quantum computing,post-quantum cryptography,elliptic curve cryptography,ai,encryption,bitcoin developer,quantumrekt,bitcoin one million"
 
         [languages.en.menu] # It is possible to change the menu too.
 
@@ -114,6 +114,10 @@ pygmentsUseClasses = true
                 weight = 6
                 url = "mempalace"
             [[languages.en.menu.main]]
-                name = "Contact"
+                name = "Press"
                 weight = 7
+                url = "press"
+            [[languages.en.menu.main]]
+                name = "Contact"
+                weight = 8
                 url = "contact"

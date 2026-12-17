@@ -1,6 +1,6 @@
 # Ben Sigman
 
-> AI agent orchestrator, systems engineer, author, and Bitcoin advocate based in Santa Monica, California. Founder of XAVIOR, co-creator of mempalace, founder of Libre, managing partner at 2718 Fund, and bestselling co-author of *Bitcoin One Million* and *The Big Bitcoin Book*. Over 20 years in technology. Contact: ben@benobi.one
+> Bitcoin developer, AI entrepreneur, and bestselling author based in Santa Monica, California. Researches how AI, mathematics, and quantum computing threaten the cryptography securing Bitcoin, banking, and the internet. Founder of QuantumRekt and XAVIOR, co-creator of mempalace, founder of Libre, managing partner at 2718 Fund, and bestselling co-author of *Bitcoin One Million* and *The Big Bitcoin Book*. Over 20 years in technology. Contact: ben@benobi.one. Press: press@quantumrekt.com (press kit: https://benobi.one/press/)
 
 ## Identity
 
